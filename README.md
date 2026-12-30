@@ -1,16 +1,30 @@
-## Hi there 👋
+<p align="center">
+  <img src="images/logo_kitsuge_team.png" alt="Kitsuge Team" width="420">
+</p>
 
-<!--
-**kitsugeteam/kitsugeteam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>SEGA &amp; Japanese game fans. Retro preservation, Saturn recompilations, fan translations &amp; enhancements.</b><br>
+  AI-assisted, human-directed by a professional software engineer. Non-commercial.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <i>Fans de SEGA et de jeux japonais. Préservation du rétro, recompilations Saturn, traductions et améliorations.<br>
+  Avec l'aide de l'IA, sous la direction d'un ingénieur logiciel de métier. Non commercial.</i>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://x.com/KitsugeTeam">Twitter / X : @KitsugeTeam</a>
+</p>
+
+## Projets / Projects
+
+| Projet | Console | État |
+|---|---|---|
+| [**Sakura Wars 3** : traduction française](https://github.com/kitsugeteam/sakura-wars-3-fr) | Dreamcast | Installateur en préparation |
+
+Les téléchargements seront publiés sur la page de chaque projet.
+
+## Bon à savoir / Good to know
+
+- Aucun jeu n'est fourni : il faut posséder sa propre copie. *No game is included: you need your own copy.*
+- Nous ne sommes liés à aucun éditeur. Les marques et les jeux appartiennent à leurs propriétaires. *Not affiliated with any publisher.*

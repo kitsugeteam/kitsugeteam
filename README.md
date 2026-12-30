@@ -26,7 +26,7 @@
 | Projet | Console | État |
 |---|---|---|
 | [**Sakura Wars 3** : traduction française](https://github.com/kitsugeteam/sakura-wars-3-fr) | Dreamcast | [Disponible](https://github.com/kitsugeteam/sakura-wars-3-fr/releases/latest) · [Trailer](https://youtu.be/6De8tohUkGI) |
-| [**Steep Slope Sliders HD Recomp** : portage Windows](https://github.com/kitsugeteam/steep-slope-sliders-hd-recomp) | Saturn | En cours / Work in progress |
+| [**Steep Slope Sliders HD Recomp** : portage Windows](https://github.com/kitsugeteam/steep-slope-sliders-hd-recomp) | Saturn | [Disponible (1.0.0)](https://github.com/kitsugeteam/steep-slope-sliders-hd-recomp/releases/latest) |
 
 Les téléchargements seront publiés sur la page de chaque projet.
 

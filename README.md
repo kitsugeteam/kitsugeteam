@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://x.com/KitsugeTeam">Twitter / X : @KitsugeTeam</a>
+  <a href="https://x.com/KitsugeTeam">Twitter / X : @KitsugeTeam</a> · <a href="https://www.youtube.com/@KitsugeTeam">YouTube</a>
 </p>
 
 ## Projets / Projects

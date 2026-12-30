@@ -13,6 +13,11 @@
 </p>
 
 <p align="center">
+  <b>Kitsuge</b> = <i>kitsune</i> (renard) + <i>game</i>.<br>
+  <i>Kitsuge = kitsune (fox) + game.</i>
+</p>
+
+<p align="center">
   <a href="https://x.com/KitsugeTeam">Twitter / X : @KitsugeTeam</a> · <a href="https://www.youtube.com/@KitsugeTeam">YouTube</a>
 </p>
 

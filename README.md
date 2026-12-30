@@ -26,6 +26,6 @@ Les téléchargements seront publiés sur la page de chaque projet.
 
 ## Bon à savoir / Good to know
 
-- Nos traductions partent toujours du texte japonais d'origine, jamais d'une autre traduction. *Our translations always start from the original Japanese text, never from another translation.*
+- Nos traductions partent du japonais d'origine, pas du travail d'autres équipes. Les sources de vérification sont citées sur la page de chaque projet. *We translate from the original Japanese, not from other teams' work. Sources used for checking are credited on each project page.*
 - Aucun jeu n'est fourni : il faut posséder sa propre copie. *No game is included: you need your own copy.*
 - Nous ne sommes liés à aucun éditeur. Les marques et les jeux appartiennent à leurs propriétaires. *Not affiliated with any publisher.*

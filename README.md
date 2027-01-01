@@ -26,8 +26,8 @@
 | Projet | Console | État |
 |---|---|---|
 | [**Sakura Wars 3** : traduction française](https://github.com/kitsugeteam/sakura-wars-3-fr) | Dreamcast | [Disponible](https://github.com/kitsugeteam/sakura-wars-3-fr/releases/latest) · [Trailer](https://youtu.be/6De8tohUkGI) |
-| [**Steep Slope Sliders HD Recomp** : portage Windows](https://github.com/kitsugeteam/steep-slope-sliders-hd-recomp) | Saturn | [Disponible](https://github.com/kitsugeteam/steep-slope-sliders-hd-recomp/releases/latest) |
-| [**Sonic Battle HD Rematch** : HD, écran large et multijoueur local sur Windows](https://github.com/kitsugeteam/sonic-battle-hd) | Game Boy Advance | [Disponible](https://github.com/kitsugeteam/sonic-battle-hd/releases/latest) |
+| [**Steep Slope Sliders HD Recomp** : portage Windows](https://github.com/kitsugeteam/steep-slope-sliders-hd-recomp) | Saturn | [Disponible](https://github.com/kitsugeteam/steep-slope-sliders-hd-recomp/releases/latest) · [Trailer](https://youtu.be/OWVUN7mpkSI) |
+| [**Sonic Battle HD Rematch** : HD, écran large et multijoueur local sur Windows](https://github.com/kitsugeteam/sonic-battle-hd) | Game Boy Advance | [Disponible](https://github.com/kitsugeteam/sonic-battle-hd/releases/latest) · [Trailer](https://youtu.be/f9GsA8MOIPc) |
 
 Les téléchargements sont sur la page de chaque projet.
 
